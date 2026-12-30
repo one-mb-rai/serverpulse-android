@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ServerPulse</string>
+    <string name="widget_label">ServerPulse Status</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Server rack bars -->
+    <path
+        android:fillColor="#30363D"
+        android:pathData="M34,34h40c2.2,0 4,1.8 4,4v6c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4v-6C30,35.8 31.8,34 34,34z" />
+    <path
+        android:fillColor="#3FB950"
+        android:pathData="M38,41a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z" />
+    <path
+        android:fillColor="#30363D"
+        android:pathData="M34,60h40c2.2,0 4,1.8 4,4v6c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4v-6C30,61.8 31.8,60 34,60z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M38,67a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0z" />
+    <!-- Cyan heartbeat pulse line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,54h16l5,-10l8,20l6,-14l4,4h21"
+        android:strokeWidth="4.2"
+        android:strokeColor="#22D3EE"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
