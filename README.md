@@ -2,6 +2,11 @@
 
 A distributable, multi-server Android monitoring & control app built with **Jetpack Compose + Material 3** (zero hardcoded server IPs or tokens). Pairs with the zero-dependency Python 3 companion agent (`serverpulse-api`).
 
+## Screenshots
+| Overview | Remote & Backup | Apps & Services | Settings & Alerts |
+| :---: | :---: | :---: | :---: |
+| ![Overview](docs/screenshots/overview.png) | ![Remote & Backup](docs/screenshots/remote-backup.png) | ![Apps & Services](docs/screenshots/apps.png) | ![Settings & Alerts](docs/screenshots/settings.png) |
+
 ## Features
 - **Multi-Server Monitoring:** CPU, RAM, load average, uptime, thermals, optional GPU, filesystems, and standby-safe HDD states (`hdparm -C`).
 - **History Sparklines:** Lightweight Canvas-based trend charts for CPU, Memory, and peak temperature via `/api/history`.
